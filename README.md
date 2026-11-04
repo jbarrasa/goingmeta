@@ -97,7 +97,7 @@ We will use this repo to share all resources used in the sessions. Give them a t
 | 8  | May 5 | The Graph Behind the Graph: Tracing Ontology Design Decisions | `Agents` `Ontology` `Skills` `LLM` | [📺](https://youtube.com/live/FuUNOBdRRLQ) | [💻](https://github.com/jbarrasa/goingmeta/tree/main/session46) |
 | 9  | June 2 | Shape agent memory with ontologies | `Agents` `Ontology` `Skills` `LLM`  | [📺](https://youtube.com/live/fEQlTt7vDb0) |  |
 | 10  | July 7 | Actionable Knowledge For Agents With Context Graphs | `Agents` `Ontology` `Skills` `LLM`  | [📺](https://youtube.com/live/JGFoTQt4GA0) | [💻](https://github.com/jbarrasa/goingmeta/tree/main/session48) |
-| 11  | August | Unwrapping OKF (and Season 3) | `OKF` `Agents` `Ontology` `Skills` `LLM` | [📺](https://youtube.com/live/h4DLcWi9jGc) | [💻](https://github.com/jbarrasa/goingmeta/tree/main/session49) |
+| 11  | Aug 4 | Unwrapping OKF (and Season 3) | `OKF` `Agents` `Ontology` `Skills` `LLM` | [📺](https://youtube.com/live/h4DLcWi9jGc) | [💻](https://github.com/jbarrasa/goingmeta/tree/main/session49) |
 
 ## SEASON 4
 
@@ -107,5 +107,4 @@ We will use this repo to share all resources used in the sessions. Give them a t
 |---:|:-----:| -----:|:---------:|:--------------------------:|:---:|
 | 1  | Nov 3 | Jev, Decision Models and Graphs | `Jev` `Agents` `LLM` | [📺](https://youtube.com/live/txk-aM44bAc) | [💻](https://github.com/jbarrasa/goingmeta/tree/main/session50) |
 | 2  | Dec 1 | tbd |  | [📺](###) | [💻](###) |
-
 
