@@ -104,4 +104,5 @@ We will use this repo to share all resources used in the sessions. Give them a t
 | #  | broadcast | title |tags| recording  | code |
 |---:|:-----:| -----:|:---------:|:--------------------------:|:---:|
 | 1  | Nov 3 | Jev, Decision Models and Graphs | `Jev` `Agents` `LLM` | [📺](https://youtube.com/live/txk-aM44bAc) | [💻](https://github.com/jbarrasa/goingmeta/tree/main/session50) |
+| 2  | Dec 1 | tbd |  | [📺](###) | [💻](###) |
 
