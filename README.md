@@ -101,8 +101,11 @@ We will use this repo to share all resources used in the sessions. Give them a t
 
 ## SEASON 4
 
+### 2026 sessions
+
 | #  | broadcast | title |tags| recording  | code |
 |---:|:-----:| -----:|:---------:|:--------------------------:|:---:|
 | 1  | Nov 3 | Jev, Decision Models and Graphs | `Jev` `Agents` `LLM` | [📺](https://youtube.com/live/txk-aM44bAc) | [💻](https://github.com/jbarrasa/goingmeta/tree/main/session50) |
 | 2  | Dec 1 | tbd |  | [📺](###) | [💻](###) |
+| 11  | August | Unwrapping OKF (and Season 3) | `OKF` `Agents` `Ontology` `Skills` `LLM` | [📺](https://youtube.com/live/h4DLcWi9jGc) | [💻](https://github.com/jbarrasa/goingmeta/tree/main/session49) |
 
