@@ -106,5 +106,11 @@ We will use this repo to share all resources used in the sessions. Give them a t
 | #  | broadcast | title |tags| recording  | code |
 |---:|:-----:| -----:|:---------:|:--------------------------:|:---:|
 | 1  | Nov 3 | Jev, Decision Models and Graphs | `Jev` `Agents` `LLM` | [📺](https://youtube.com/live/txk-aM44bAc) | [💻](https://github.com/jbarrasa/goingmeta/tree/main/session50) |
-| 2  | Dec 1 | tbd |  | [📺](###) | [💻](###) |
+| 2  | Dec 1 | Graphs With Meaning: Relate Meets the Ontology Spec | 'relate' 'Ontology' 'agenticai' 'Agents' | [📺](https://youtube.com/live/nNpLhyZfTAk) | [💻](https://github.com/jbarrasa/goingmeta/tree/main/session51) |
+
+### 2027 sessions
+
+| #  | broadcast | title |tags| recording  | code |
+|---:|:-----:| -----:|:---------:|:--------------------------:|:---:|
+| 3  | Jan 5 | tbd |  | [📺](###) | [💻](###) |
 
